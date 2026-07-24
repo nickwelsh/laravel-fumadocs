@@ -1,0 +1,15 @@
+---
+title: "Introduction"
+description: {{ description_json }}
+---
+
+# {{ title }}
+
+Write human-facing documentation in this directory. Generated API pages live in
+the API Reference section and are safe to regenerate.
+
+Link to generated PHP APIs by fully qualified name:
+
+```mdx
+<ApiLink symbol="Vendor\Package\Example" />
+```

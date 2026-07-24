@@ -1,0 +1,6 @@
+{
+  "title": "Guide",
+  "description": "Handwritten documentation.",
+  "root": true,
+  "pages": ["index"]
+}

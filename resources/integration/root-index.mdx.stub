@@ -1,0 +1,9 @@
+---
+title: {{ title_json }}
+description: {{ description_json }}
+---
+
+# {{ title }}
+
+Choose the Guide for handwritten documentation, API Reference for generated PHP
+symbols, or OpenAPI when an HTTP API specification is enabled.

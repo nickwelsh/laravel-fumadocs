@@ -1,0 +1,67 @@
+{
+    "name": "nickwelsh/laravel-fumadocs",
+    "description": "Generate Fumadocs documentation and PHP API references for Laravel applications and packages.",
+    "keywords": [
+        "documentation",
+        "fumadocs",
+        "laravel",
+        "openapi",
+        "php"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Nick Welsh"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/console": "^11.0|^12.0|^13.0",
+        "illuminate/contracts": "^11.0|^12.0|^13.0",
+        "illuminate/filesystem": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "nikic/php-parser": "^5.6",
+        "symfony/finder": "^7.0|^8.0",
+        "symfony/process": "^7.0|^8.0"
+    },
+    "require-dev": {
+        "larastan/larastan": "^3.0",
+        "laravel/pint": "^1.24",
+        "mockery/mockery": "^1.6",
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "pestphp/pest": "^3.8|^4.0",
+        "pestphp/pest-plugin-arch": "^3.1|^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "LaravelFumadocs\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "LaravelFumadocs\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "analyse": "phpstan analyse --memory-limit=1G",
+        "format": "pint",
+        "format:test": "pint --test",
+        "test": "pest"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "LaravelFumadocs\\FumadocsServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        },
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
